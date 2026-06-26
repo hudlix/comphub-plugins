@@ -1,6 +1,5 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "comphub",
+  "name": "hudlix",
   "owner": {
     "name": "hudlix",
     "url": "https://github.com/hudlix"
@@ -11,12 +10,12 @@
   },
   "plugins": [
     {
-      "name": "comphub-continuity",
-      "source": "./comphub-continuity",
+      "name": "comphub",
+      "source": "./comphub",
       "displayName": "CompHub Continuity",
-      "description": "Per-repo committed AI session memory — the /compass command (recall, start, log, end, resume, todo, pick, loop).",
+      "description": "Per-repo committed AI session memory — the /comphub command (recall, start, log, end, resume, todo, pick, loop).",
       "license": "Apache-2.0",
-      "keywords": ["session-memory", "continuity", "compass", "comphub", "git"],
+      "keywords": ["session-memory", "continuity", "comphub", "git"],
       "author": {
         "name": "hudlix"
       },
