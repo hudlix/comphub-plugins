@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "comphub-continuity",
+  "displayName": "CompHub Continuity",
+  "version": "0.1.0",
+  "description": "Per-repo committed AI session memory for Claude Code — the /compass command: recall, the start → log → end session lifecycle (plus resume), a to-do backlog (todo, pick), and an autonomous batch runner (loop) that opens one PR per task.",
+  "author": {
+    "name": "hudlix",
+    "url": "https://github.com/hudlix"
+  },
+  "homepage": "https://comphub.io",
+  "repository": "https://github.com/hudlix/comphub",
+  "license": "Apache-2.0",
+  "keywords": ["session-memory", "continuity", "compass", "comphub", "git"]
+}
